@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autolooter",
+  "version": "${version}",
+  "name": "AutoLooter",
+  "description": "End ship looter: dragon head, elytra frames, chests, auto-mend, void auto-log, with an in-game settings GUI.",
+  "authors": [],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["autolooter.AutoLooterMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
